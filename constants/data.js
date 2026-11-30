@@ -1,8 +1,8 @@
 const userData = {
   name: "Prija Cash",
   fullName: "Prija Phaphouampheng",
-  tagline: "Content Creator & Web3 Partnerships",
-  headline: "Prija Cash · Content Creator & Web3 Partnerships",
+  tagline: "AI Automation & Web3 Partnerships",
+  headline: "Prija Cash · AI Automation & Web3 Partnerships",
   avatarUrl: "/avatar.png",
   siteUrl: "https://simple-developer-portfolio-website-sigma.vercel.app",
   email: "prijacash@gmail.com",
