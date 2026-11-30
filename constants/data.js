@@ -8,6 +8,52 @@ const userData = {
   email: "prijacash@gmail.com",
   phone: "available upon request",
   address: "Westminster, California",
+  aiWork: [
+    {
+      title: "Fraud Finder",
+      label: "AI AGENTS",
+      summary:
+        "AI-agent workflow that screened public Medicare and Medicaid data, flagged $955.3M in billing for review, and produced 50 tips in 19 days.",
+      links: [
+        {
+          label: "GitHub",
+          href: "https://github.com/prijacash/fraud-finder",
+        },
+      ],
+    },
+    {
+      title: "OC HVAC AI Assistant",
+      label: "RAG",
+      summary:
+        "AI customer assistant demo with cited answers and service booking.",
+      links: [
+        {
+          label: "Live demo",
+          href: "https://oc-hvac-ai-assistant.vercel.app",
+        },
+        {
+          label: "GitHub",
+          href: "https://github.com/prijacash/oc-hvac-ai-assistant",
+        },
+      ],
+    },
+    {
+      title: "Local SEO Audit",
+      label: "AI TOOL",
+      summary:
+        "Audits a local business (Google rank, reviews, website, listings) and returns a prioritized fix list.",
+      links: [
+        {
+          label: "Live demo",
+          href: "https://localseoaudit.vercel.app",
+        },
+        {
+          label: "GitHub",
+          href: "https://github.com/prijacash/ai-visibility-audit",
+        },
+      ],
+    },
+  ],
   ventures: [
     {
       title: "Meme projects",
