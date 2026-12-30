@@ -32,14 +32,25 @@ export default function AboutMe() {
                 Contact
               </h2>
               <p className="text-lg text-gray-500 mt-4 dark:text-gray-300">
-                Send a{" "}
+                Reach me on{" "}
                 <a
-                  href={`mailto:${userData.email}`}
+                  href={userData.socialLinks.linkedin}
+                  target="_blank"
+                  rel="noreferrer"
                   className="text-gray-800 border-b-2 border-gray-800 dark:border-gray-300 font-bold dark:text-gray-300"
                 >
-                  mail
+                  LinkedIn
                 </a>{" "}
-                and I'll get back to you.
+                or{" "}
+                <a
+                  href={userData.socialLinks.twitter}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-gray-800 border-b-2 border-gray-800 dark:border-gray-300 font-bold dark:text-gray-300"
+                >
+                  X
+                </a>
+                .
               </p>
             </div>
             <h2 className="text-xl font-semibold text-gray-700 mt-8 dark:text-gray-200">
