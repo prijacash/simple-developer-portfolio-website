@@ -5,7 +5,6 @@ const userData = {
   headline: "Prija Cash · AI Automation & Web3 Partnerships",
   avatarUrl: "/avatar.png",
   siteUrl: "https://simple-developer-portfolio-website-sigma.vercel.app",
-  email: "prijacash@gmail.com",
   phone: "available upon request",
   address: "Westminster, California",
   aiWork: [
@@ -143,7 +142,7 @@ const userData = {
     },
   ],
   socialLinks: {
-    twitter: "https://twitter.com/prijacash",
+    twitter: "https://x.com/prijacash",
     linkedin: "https://www.linkedin.com/in/prijacash/",
   },
 };
